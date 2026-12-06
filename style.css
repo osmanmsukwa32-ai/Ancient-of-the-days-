@@ -1,0 +1,940 @@
+
+/* ==========================================
+   ANCIENT OF THE DAYS
+   RASTAFARI REASON SESSION
+   COMPLETE RESPONSIVE CSS
+   GREEN - GOLD - RED DESIGN
+========================================== */
+
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green: #008000;
+    --gold: #FFD700;
+    --red: #CE1126;
+    --white: #ffffff;
+    --dark: #172000;
+    --black: #111111;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 130px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: var(--dark);
+    background: var(--green);
+}
+
+
+/* 2. FLAG BACKGROUND */
+
+.header,
+.hero,
+.about,
+.departments,
+.knowledge,
+.contact,
+footer {
+    background: linear-gradient(
+        to bottom,
+        var(--green) 0%,
+        var(--green) 33.33%,
+        var(--gold) 33.33%,
+        var(--gold) 66.66%,
+        var(--red) 66.66%,
+        var(--red) 100%
+    );
+}
+
+
+/* 3. HEADER */
+
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding: 20px 5%;
+
+    border-top: 5px solid var(--white);
+    border-bottom: 5px solid var(--white);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-image {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--gold);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.logo h1 {
+    color: var(--gold);
+    font-size: 25px;
+    font-weight: 900;
+    text-shadow: 2px 2px 4px black;
+}
+
+.logo h1 span {
+    color: var(--white);
+}
+
+.logo p {
+    color: var(--white);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 3px black;
+}
+
+
+/* 4. NAVIGATION */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.navbar a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px 13px;
+    border-radius: 6px;
+    text-shadow: 1px 1px 3px black;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    background: var(--gold);
+    color: var(--dark);
+    text-shadow: none;
+}
+
+
+/* 5. LANGUAGE SELECTOR */
+
+.language-selector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: var(--white);
+    font-weight: bold;
+    text-shadow: 1px 1px 3px black;
+}
+
+.language-selector select {
+    max-width: 100%;
+    padding: 10px;
+    background: var(--white);
+    color: var(--black);
+    border: 2px solid var(--gold);
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+
+/* 6. ACCOUNT BUTTONS */
+
+.account-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.account-actions button {
+    padding: 10px 17px;
+    background: var(--green);
+    color: var(--white);
+    border: 2px solid var(--gold);
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.account-actions button:hover {
+    background: var(--red);
+}
+
+
+/* 7. MOBILE MENU BUTTON */
+
+.menu-btn {
+    display: none;
+    padding: 10px 15px;
+    background: var(--gold);
+    color: var(--dark);
+    border: 2px solid var(--white);
+    border-radius: 6px;
+    font-size: 23px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-btn:hover {
+    background: var(--red);
+    color: var(--white);
+}
+
+
+/* 8. HERO SECTION */
+
+.hero {
+    width: 100%;
+    height: auto;
+    display: block;
+    padding: 15px 0;
+    text-align: center;
+    border-bottom: 5px solid var(--white);
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    margin: auto;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* 9. HERO CONTENT */
+
+.hero-content {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    width: 90%;
+    max-width: 850px;
+    margin: auto;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    background: rgba(0, 0, 0, 0.55);
+    border: 3px solid var(--gold);
+    border-radius: 12px;
+}
+
+.hero-content h1,
+.hero-content h2,
+.hero-content h3,
+.hero-content p {
+    color: var(--white);
+    text-shadow: 2px 2px 5px black;
+}
+
+.hero-content h1 {
+    font-size: clamp(28px, 6vw, 60px);
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.hero-content h2 {
+    font-size: 25px;
+}
+
+.hero-content h3 {
+    font-size: 22px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+
+/* 10. HERO BUTTON */
+
+.hero-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: var(--green);
+    color: var(--white);
+    border: 3px solid var(--gold);
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: var(--red);
+    transform: translateY(-5px);
+}
+
+
+/* 11. ABOUT SECTION */
+
+.about {
+    padding: 60px 8%;
+    text-align: center;
+    border-top: 5px solid var(--white);
+    border-bottom: 5px solid var(--white);
+}
+
+.about h2 {
+    color: var(--white);
+    font-size: 32px;
+    text-shadow: 2px 2px 4px black;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    color: var(--dark);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+/* 12. DEPARTMENTS SECTION */
+
+.departments {
+    padding: 75px 5%;
+    text-align: center;
+    border-bottom: 5px solid var(--white);
+}
+
+.departments h2 {
+    color: var(--white);
+    font-size: 34px;
+    text-shadow: 2px 2px 4px black;
+    margin-bottom: 15px;
+}
+
+.departments > p {
+    color: var(--white);
+    font-weight: bold;
+    text-shadow: 1px 1px 3px black;
+    margin-bottom: 35px;
+}
+
+
+/* 13. DEPARTMENT GRID */
+
+.department-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+
+/* 14. DEPARTMENT CARDS */
+
+.card {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 3px solid var(--white);
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:nth-child(3n+1) {
+    background: var(--green);
+}
+
+.card:nth-child(3n+2) {
+    background: var(--gold);
+}
+
+.card:nth-child(3n) {
+    background: var(--red);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+    background: var(--black);
+}
+
+.card h3 {
+    color: var(--white);
+    font-size: 21px;
+    line-height: 1.3;
+    margin-bottom: 10px;
+    padding: 15px 10px 5px;
+    text-shadow: 1px 1px 3px black;
+}
+
+.card p {
+    color: var(--white);
+    font-size: 15px;
+    line-height: 1.6;
+    padding: 0 12px 18px;
+    text-shadow: 1px 1px 3px black;
+}
+
+.card:nth-child(3n+2) h3,
+.card:nth-child(3n+2) p {
+    color: var(--dark);
+    text-shadow: none;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px var(--white);
+}
+
+.card-btn {
+    display: inline-block;
+    margin: 0 12px 18px;
+    padding: 10px 15px;
+    background: var(--green);
+    color: var(--white);
+    border: 2px solid var(--white);
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    background: var(--red);
+}
+
+
+/* 15. KNOWLEDGE SECTION */
+
+.knowledge {
+    padding: 75px 8%;
+    text-align: center;
+    border-top: 5px solid var(--white);
+    border-bottom: 5px solid var(--white);
+}
+
+.knowledge h2 {
+    color: var(--white);
+    font-size: 35px;
+    text-shadow: 2px 2px 4px black;
+    margin-bottom: 20px;
+}
+
+.knowledge p {
+    max-width: 800px;
+    margin: auto;
+    color: var(--dark);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/* 16. CONTACT SECTION */
+
+.contact {
+    padding: 70px 20px;
+    text-align: center;
+    border-bottom: 5px solid var(--white);
+}
+
+.contact h2 {
+    color: var(--white);
+    font-size: 30px;
+    text-shadow: 2px 2px 4px black;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    color: var(--dark);
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.contact a {
+    display: inline-block;
+    padding: 14px 30px;
+    background: var(--green);
+    color: var(--white);
+    border: 3px solid var(--white);
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    background: var(--red);
+}
+
+
+/* 17. FOOTER */
+
+footer {
+    padding: 45px 20px;
+    text-align: center;
+    border-top: 5px solid var(--white);
+}
+
+footer h3 {
+    color: var(--white);
+    font-size: 27px;
+    text-shadow: 2px 2px 4px black;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: var(--dark);
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+
+/* 18. LOGIN AND REGISTER MODALS */
+
+.account-modal[hidden],
+.user-dashboard[hidden] {
+    display: none !important;
+}
+
+.account-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-y: auto;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.account-box {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    padding: 30px;
+    background: var(--white);
+    color: var(--dark);
+    border: 5px solid var(--gold);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.account-box h2 {
+    color: var(--green);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.account-box p {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    width: 35px;
+    height: 35px;
+    background: var(--red);
+    color: var(--white);
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.account-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.account-box form label {
+    font-weight: bold;
+}
+
+.account-box form input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid var(--green);
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.account-box form button {
+    margin-top: 10px;
+    padding: 13px;
+    background: var(--green);
+    color: var(--white);
+    border: 2px solid var(--gold);
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.account-box form button:hover {
+    background: var(--red);
+}
+
+.account-box > p button {
+    background: none;
+    border: none;
+    color: var(--green);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* 19. USER DASHBOARD */
+
+.user-dashboard {
+    padding: 35px 20px;
+    margin: 25px auto;
+    max-width: 900px;
+    text-align: center;
+    background: var(--gold);
+    border: 3px solid var(--white);
+    border-radius: 12px;
+}
+
+.user-dashboard h2 {
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.user-dashboard button {
+    padding: 10px 20px;
+    background: var(--green);
+    color: var(--white);
+    border: 2px solid var(--white);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* 20. GLOBAL ARTICLE SEARCH */
+
+.article-search,
+.saved-articles {
+    padding: 60px 6%;
+    text-align: center;
+    background: var(--white);
+    border-top: 5px solid var(--green);
+    border-bottom: 5px solid var(--red);
+}
+
+.article-search h2,
+.saved-articles h2 {
+    color: var(--green);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.article-search p,
+.saved-articles p {
+    margin-bottom: 20px;
+}
+
+#articleSearchForm {
+    width: 100%;
+    max-width: 850px;
+    margin: 25px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+#articleSearchForm label {
+    width: 100%;
+    font-weight: bold;
+}
+
+#articleSearchForm input,
+#articleSearchForm select {
+    flex: 1 1 200px;
+    min-width: 0;
+    padding: 13px;
+    border: 2px solid var(--green);
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#articleSearchForm button {
+    padding: 13px 25px;
+    background: var(--green);
+    color: var(--white);
+    border: 2px solid var(--gold);
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#articleSearchForm button:hover {
+    background: var(--red);
+}
+
+
+/* 21. ARTICLE RESULTS */
+
+#articleResults,
+#savedArticleList {
+    width: 100%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+.article-card {
+    margin: 15px 0;
+    padding: 20px;
+    text-align: left;
+    background: #f5f5f5;
+    border-left: 5px solid var(--green);
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.article-card h3 {
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.article-card p {
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.article-card a {
+    color: var(--green);
+    font-weight: bold;
+}
+
+.article-card button {
+    margin: 8px 5px 0 0;
+    padding: 9px 14px;
+    background: var(--gold);
+    color: var(--dark);
+    border: 1px solid var(--green);
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* 22. ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* 23. TABLET */
+
+@media (max-width: 1000px) {
+
+    .department-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* 24. MOBILE */
+
+@media (max-width: 768px) {
+
+    html {
+        scroll-padding-top: 100px;
+    }
+
+    .header {
+        padding: 15px 4%;
+    }
+
+    .logo-image {
+        width: 50px;
+        height: 50px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        background: var(--green);
+        padding: 15px;
+        border: 3px solid var(--gold);
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .navbar a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .language-selector {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .account-actions {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .department-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 14px;
+    }
+
+    .hero-content {
+        width: 94%;
+        padding: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+    }
+
+    .hero-content h2 {
+        font-size: 19px;
+    }
+
+    .hero-content h3 {
+        font-size: 15px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .about,
+    .departments {
+        padding: 50px 5%;
+    }
+
+    .account-box {
+        padding: 25px 18px;
+    }
+
+    .article-search,
+    .saved-articles {
+        padding: 45px 5%;
+    }
+
+    .article-search h2,
+    .saved-articles h2 {
+        font-size: 24px;
+    }
+
+    #articleSearchForm {
+        flex-direction: column;
+    }
+
+    #articleSearchForm input,
+    #articleSearchForm select,
+    #articleSearchForm button {
+        width: 100%;
+    }
+
+}
+
+
+/* 25. SMALL MOBILE */
+
+@media (max-width: 400px) {
+
+    .logo h1 {
+        font-size: 19px;
+    }
+
+    .logo p {
+        font-size: 9px;
+    }
+
+    .department-container {
+        grid-template-columns: 1fr;
+    }
+
+    .departments h2 {
+        font-size: 26px;
+    }
+
+    .about h2,
+    .knowledge h2 {
+        font-size: 26px;
+    }
+
+    .contact h2 {
+        font-size: 24px;
+    }
+
+}
